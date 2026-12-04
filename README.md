@@ -38,7 +38,7 @@ To create the solid model from given drawing and section the solid model
 17. Give the Revolve Angle as 360 degree and click OK to make the wine glass.
 18. Check the preview and confirm the full 3D wine glass shape is correct.
 19. Use Inspect and Measure to check the total height is 3.520.
-20. Click on Isometric View and check base, stem and bowl are correct.<img width="617" height="658" alt="Screenshot 2026-11-29 205032" src="https://github.com/user-attachments/assets/56b4b07d-5fb7-45e9-a112-bc7725ad4ae4" />
+20. Click on Isometric View and check base, stem and bowl are correct.
 
 21. Go to File, New Drawing, From Design, place Front View, Section View and Isometric View.
 <img width="330" height="397" alt="draw" src="https://github.com/user-attachments/assets/a5abfc21-5f67-49dd-be34-4f3a83b85124" />
